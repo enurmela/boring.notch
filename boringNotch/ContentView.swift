@@ -403,6 +403,8 @@ struct ContentView: View {
                         )
                     case .shelf:
                         ShelfView()
+                    case .t3Threads:
+                        T3ThreadsView()
                     }
                 }
                 .transition(
